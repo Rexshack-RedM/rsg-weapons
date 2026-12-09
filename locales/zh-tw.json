@@ -1,0 +1,21 @@
+{
+    "cl_weapon_degraded": "你的武器壞了！",
+    "cl_weapon_broken_hint": "使用武器修理工具包來修好它。",
+    "cl_repairing_weapon": "正在修理武器",
+    "cl_repair_cancelled": "修理已取消。你的工具包沒有被使用。",
+    "cl_no_weapon_found": "未找到武器",
+    "cl_no_weapon_found_desc": "你沒有需要修理的受損武器",
+    "cl_item_need": "需要物品",
+    "cl_item_need_desc": "需要武器修理工具包！",
+    "cl_ammo_max": "彈藥已滿！",
+    "cl_infinite_ammo_title": "無限彈藥",
+    "cl_infinite_ammo_on": "無限彈藥已啟用。",
+    "cl_infinite_ammo_off": "無限彈藥已停用。",
+    "cl_no_weapon_in_hand": "你沒有拿著武器。",
+    "cl_dual_wield_full": "你兩隻手都已經拿著武器了",
+    "cl_dual_wield_failed": "無法裝備武器",
+    "sv_weapon_repair": "修理武器",
+    "sv_weapon_repaired": "%s 已修理",
+    "sv_weapon_not_damaged": "這把武器不需要修理",
+    "sv_no_permission": "你沒有許可權使用此命令。"
+}
