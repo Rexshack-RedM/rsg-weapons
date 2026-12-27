@@ -1,4 +1,4 @@
-# rsg-weapons – Docs (v3.2.0)
+# rsg-weapons – Docs (v3.2.1)
 
 ## Contents
 1. Files
@@ -29,14 +29,13 @@
 - **Repair:** use a `weapon_repair_kit` on the held gun, or the most worn gun you carry. The kit is used only when the progress bar completes.
 - **Saved loadout:** with `SaveEquippedWeapons`, equipped guns and knives are re-equipped on login and after a resource restart. Broken or missing weapons are dropped from the list.
 - **Throwables** (tomahawks, knives, dynamite, bolas, hatchets) refill ammo through rsg-ammo after the server removes the item.
-- With `Config.WeaponComponents`, components are synced with rsg-weaponcomp when equipping or breaking.
+- Weapon components are applied by rsg-weaponcomp itself, which watches the equipped weapons.
 
 ## 3. Configuration
 `config.lua`:
 | Option | Default | Meaning |
 |---|---|---|
 | `Debug` | `false` | Debug prints |
-| `WeaponComponents` | `true` | Sync components with rsg-weaponcomp |
 | `SaveEquippedWeapons` | `true` | Re-equip weapons and knives on login |
 | `RepairTime` | `30000` | Repair progress bar ms (also enforced server-side) |
 | `DegradeRate` | `0.01` | Quality lost per shot |
@@ -107,7 +106,7 @@ Support the Project : https://rexshack.tebex.store/
 
 ## Technical reference
 
-Generated from the source of **rsg-weapons 3.2.0**. Names, arguments and defaults below are read straight from the code.
+Generated from the source of **rsg-weapons 3.2.1**. Names, arguments and defaults below are read straight from the code.
 
 ### Dependencies
 
@@ -118,7 +117,6 @@ Generated from the source of **rsg-weapons 3.2.0**. Names, arguments and default
 | Option | Default | Notes |
 |---|---|---|
 | `Config.Debug` | `false` |  |
-| `Config.WeaponComponents` | `true` | sync components with rsg-weaponcomp when equipping / breaking weapons |
 | `Config.SaveEquippedWeapons` | `true` | re-equip weapons and knives on login |
 | `Config.RepairTime` | `30000` | ms the repair progress bar takes (also enforced server-side) |
 | `Config.DegradeRate` | `0.01` | quality lost per shot |

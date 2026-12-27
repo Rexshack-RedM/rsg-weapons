@@ -60,7 +60,7 @@ All item and quality changes happen **on the server**. The client only reports w
 | [rsg-core](https://github.com/Rexshack-RedM/rsg-core) | ✅ | Framework |
 | [rsg-inventory](https://github.com/Rexshack-RedM/rsg-inventory) | ✅ | Sends weapon use events, stores weapon quality |
 | [rsg-ammo](https://github.com/Rexshack-RedM/rsg-ammo) | For throwables | Ammo definitions for throwable weapons |
-| [rsg-weaponcomp](https://github.com/Rexshack-RedM/rsg-weaponcomp) | Optional | Weapon components (`Config.WeaponComponents = true`) |
+| [rsg-weaponcomp](https://github.com/Rexshack-RedM/rsg-weaponcomp) | Optional | Weapon components (it applies them itself when a weapon is equipped) |
 
 ---
 
@@ -120,7 +120,6 @@ All settings are in `config.lua`.
 
 ```lua
 Config.Debug = false                 -- print debug info to the F8 console
-Config.WeaponComponents = true       -- sync components with rsg-weaponcomp on equip / break
 Config.SaveEquippedWeapons = true    -- re-equip guns and knives on login
 ```
 

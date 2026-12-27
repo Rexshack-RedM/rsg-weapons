@@ -128,10 +128,6 @@ RegisterNetEvent('rsg-weapons:client:UseWeapon', function(weaponData)
     if quality <= 1 then
         if UsedWeapons[serial] then
             unequipWeapon(weaponName, serial, hash)
-            if Config.WeaponComponents then
-                TriggerServerEvent('rsg-weaponcomp:server:removeComponents', 'DEFAULT', weaponName, serial)
-                TriggerServerEvent('rsg-weaponcomp:server:check_comps')
-            end
         end
         notify(locale('cl_weapon_degraded'), locale('cl_weapon_broken_hint'), 'error')
         return
@@ -173,9 +169,6 @@ RegisterNetEvent('rsg-weapons:client:UseWeapon', function(weaponData)
     end
     if Config.SaveEquippedWeapons then
         TriggerServerEvent('rsg-weapons:server:saveEquippedWeapon', serial, true)
-    end
-    if Config.WeaponComponents then
-        TriggerServerEvent('rsg-weaponcomp:server:check_comps')
     end
 
     Wait(100) -- let the weapon object spawn before applying wear

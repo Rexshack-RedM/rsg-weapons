@@ -2,6 +2,11 @@
 
 All notable changes to rsg-weapons. Newest first.
 
+## 3.2.1
+
+### Removed
+- `Config.WeaponComponents` and its events: rsg-weaponcomp applies components itself and nothing listened to them.
+
 ## 3.2.0
 
 ### Documentation

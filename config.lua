@@ -1,7 +1,6 @@
 Config = {}
 
 Config.Debug = false
-Config.WeaponComponents = true -- sync components with rsg-weaponcomp when equipping / breaking weapons
 
 Config.SaveEquippedWeapons = true -- re-equip weapons and knives on login
 
