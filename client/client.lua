@@ -157,6 +157,10 @@ RegisterNetEvent('rsg-weapons:client:UseWeapon', function(weaponData)
         end
         attachPoint = slot
     else
+        -- the game holds only one long gun per model: put the other one away, or both serials share one gun and its skin
+        for other, v in pairs(UsedWeapons) do
+            if v.WeaponHash == hash then unequipWeapon(weaponName, other, hash) end
+        end
         GiveWeaponToPed(ped, hash, 0, false, true)
         SetCurrentPedWeapon(ped, hash, true)
     end
